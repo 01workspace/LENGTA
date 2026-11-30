@@ -16,6 +16,13 @@ The following three files are explicitly SAXI-branded and must not be used on LE
 
 The remaining Product 07 assets are not automatically approved; inspect their visual content and source before use.
 
+## Visual review notes
+- Clear LENGTA-branded candidates: all 4 banner PNGs, the transparent logo PNG, Product 01 (5 editorial/detail images), Product 02 (4 images including named LENGTA front/back views), Product 04 (2 studio/editorial images) and Product 06 (2 black-lace editorial images). These are candidates only; verify each original and rights/release records before production.
+- Product 03 includes visible VYRA branding and must not be reused for LENGTA.
+- Product 05 contains event/crowd-style imagery; do not use as product photography without explicit subject/model permissions and a clear LENGTA rights trail.
+- Bikini assets include mixed-model/category imagery and at least one visibly VYRA-branded image. Quarantine pending individual review; do not batch-import.
+- Product 07 has three explicitly SAXI-named images and one additional unverified image; exclude/quarantine the entire folder until ownership and brand provenance are clear.
+
 ## Integration requirements
 - Preserve original source files and use descriptive LENGTA filenames in the website's public asset directory.
 - Create responsive derivatives (AVIF/WebP) without overwriting originals.
