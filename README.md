@@ -21,6 +21,7 @@ LENGTA is a bold, seductive, unapologetic luxury intimate-fashion brand for adul
 - [Design tokens](design-tokens.json)
 - [Asset library guidance](assets/README.md)
 - [Storefront launch readiness](docs/STOREFRONT-LAUNCH-READINESS.md)
+- [Supplied image archive inventory](docs/ASSET-INVENTORY.md)
 - [Brand strategy and identity documents](docs/)
 
 ## Migration status
