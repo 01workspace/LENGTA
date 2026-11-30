@@ -61,3 +61,10 @@
  .edit-detail-copy h1{font-size:50px}
  .not-found{padding:85px 7vw;min-height:60vh}
 }
+
+.category-card>a{display:block}
+a:focus-visible{outline:2px solid var(--champagne);outline-offset:5px}
+.category-card .category-art{transition:filter .35s ease,transform .35s ease}
+.category-card>a:hover .category-art{filter:brightness(1.12)}
+.collection-visual,.edit-detail-art{isolation:isolate}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.category-card .category-art{transition:none}}
